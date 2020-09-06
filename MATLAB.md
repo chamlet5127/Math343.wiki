@@ -1,11 +1,11 @@
-# What is MATLAB?#
+# What is MATLAB?
 
 MATLAB stands for MATrix LABoratory. It is a programming environment used for scientific computing.
 
-# Why learn MATLAB? # 
+# Why learn MATLAB? 
 MATLAB has been and still is an industry standard in many fields. Many companies have long-running processes that are written in and driven by MATLAB. Knowing MATLAB, in addition to it being a powerful application, is a useful skill to have as part of your professional development. 
 
-# MATLAB vs. Python (or other open-source environments)#
+# MATLAB vs. Python (or other open-source environments)
 Good things about open-source software (such as Python): It's free (!!), it is often just as powerful as proprietary software. There is a robust user community in most cases. There are usually fewer pre-loaded background operations, so sometimes things run faster. 
 
 Not so great things about open-source software: It often has a steeper learning curve, so if it is your first programming experience it can be frustrating (unless you're taking it as part of a structured class.) The built-in support can be harder to navigate. You're often on your own to fix problems in your environment or debug unusual problems. 
